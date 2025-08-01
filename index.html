@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>रक्षाबंधन की शुभकामनाएं 🎁</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ffe6f0, #e0ffff);
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      color: #333;
+    }
+
+    .container {
+      background: #fff0f5;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(255, 105, 180, 0.4);
+      max-width: 400px;
+      animation: glow 2s infinite alternate;
+      border: 2px solid #ffb6c1;
+    }
+
+    @keyframes glow {
+      0% {
+        box-shadow: 0 0 10px #ff69b4;
+        transform: scale(1);
+      }
+      100% {
+        box-shadow: 0 0 20px #ff69b4;
+        transform: scale(1.01);
+      }
+    }
+
+    h1 {
+      color: #d63384;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+      100% { transform: scale(1); }
+    }
+
+    .wish {
+      font-size: 18px;
+      margin: 20px 0;
+    }
+
+    .rakhi-img {
+      width: 120px;
+      height: auto;
+      margin-bottom: 15px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .share {
+      margin-top: 20px;
+    }
+
+    .share button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      background-color: #ff69b4;
+      color: white;
+      border-radius: 10px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+
+    .share button:hover {
+      background-color: #ff1493;
+      transform: scale(1.05);
+    }
+
+    #ad-container {
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="rakhi.png" alt="राखी की फोटो" class="rakhi-img">
+    <h1>रक्षाबंधन की शुभकामनाएं!</h1>
+    <div class="wish">
+      इस पावन अवसर पर बहन-भाई के रिश्ते और मजबूत हों,<br>
+      खुशियां आपके जीवन में भर जाएं। <br><br>
+      💖 हैप्पी राखी! 💖
+    </div>
+
+    <div class="share">
+      <button onclick="shareWishes()">शेयर करें</button>
+    </div>
+
+    <div id="ad-container">
+      <!-- ✅ Adsterra Ad Code Inserted -->
+      <script async="async" data-cfasync="false" src="//pl27310203.profitableratecpm.com/2025153b6a5afc031dc57f3609368a24/invoke.js"></script>
+      <div id="container-2025153b6a5afc031dc57f3609368a24"></div>
+    </div>
+  </div>
+
+  <script>
+    function shareWishes() {
+      const message = "🎁रक्षाबंधन की ढेर सारी शुभकामनाएं!🎁\nएक प्यारी वेबसाइट देखो: " + window.location.href;
+      if (navigator.share) {
+        navigator.share({ text: message });
+      } else {
+        alert("Copy this message and share:\n" + message);
+      }
+    }
+  </script>
+</body>
+</html>
